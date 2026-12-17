@@ -21,7 +21,7 @@ const logger = require("../../../utils/logger");
 
 function loadFBClient() {
     try {
-        const vendorPath = path.join(__dirname, "vendor", "fb-e2ee.cjs");
+        const vendorPath = path.join(__dirname, "e2ee", "vendor", "fb-e2ee.cjs");
         return require(vendorPath).FBClient;
     } catch (err) {
         throw new Error(
